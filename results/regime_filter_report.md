@@ -17,7 +17,7 @@ Recommendation is based on average robustness score across model and portfolio c
 | baseline              |             2.0071 |                         0.4224 |            -0.2019 |                     0.2539 |                 0.3212 |                  1 |
 | defensive_mode        |             1.9207 |                         0.3360 |            -0.2082 |                     0.1499 |                 0.2125 |                  1 |
 | reduced_exposure_mode |             1.7470 |                         0.1622 |            -0.1946 |                     0.2307 |                 0.0757 |                  1 |
-| cash_mode             |             1.5441 |                        -0.0407 |            -0.2027 |                     0.1960 |                -0.2113 |                  1 |
+| cash_mode             |             1.5441 |                        -0.0407 |            -0.2027 |                     0.1960 |                -0.2130 |                  1 |
 
 ## Best Out-Of-Sample Combinations
 

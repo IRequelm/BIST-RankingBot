@@ -193,6 +193,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,momentum_heavy,3,momentum_heavy,3,False,1.0,3,-0.011686970663348265,0.002,-0.013686970663348265,8.794194307921389,out_of_sample
 2026-09-30,cash_mode,momentum_heavy,3,cash,0,True,1.0,0,0.0,0.0,0.0,8.794194307921389,out_of_sample
 2026-10-31,cash_mode,momentum_heavy,3,cash,0,True,1.0,0,0.0,0.0,0.0,8.794194307921389,out_of_sample
+2026-11-30,cash_mode,momentum_heavy,3,cash,0,True,1.0,0,0.0,0.0,0.0,8.794194307921389,out_of_sample
 2018-10-31,defensive_mode,momentum_heavy,3,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,momentum_heavy,3,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,momentum_heavy,3,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -581,6 +582,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,momentum_heavy,5,momentum_heavy,5,False,1.0,5,-0.05079843448203521,0.002,-0.05279843448203521,8.903487579417659,out_of_sample
 2026-09-30,cash_mode,momentum_heavy,5,cash,0,True,1.0,0,0.0,0.0,0.0,8.903487579417659,out_of_sample
 2026-10-31,cash_mode,momentum_heavy,5,cash,0,True,1.0,0,0.0,0.0,0.0,8.903487579417659,out_of_sample
+2026-11-30,cash_mode,momentum_heavy,5,cash,0,True,1.0,0,0.0,0.0,0.0,8.903487579417659,out_of_sample
 2018-10-31,defensive_mode,momentum_heavy,5,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,momentum_heavy,5,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,momentum_heavy,5,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -969,6 +971,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,momentum_heavy,10,momentum_heavy,10,False,1.0,10,-0.0586612675507408,0.002,-0.060661267550740805,9.062995553737872,out_of_sample
 2026-09-30,cash_mode,momentum_heavy,10,cash,0,True,1.0,0,0.0,0.0,0.0,9.062995553737872,out_of_sample
 2026-10-31,cash_mode,momentum_heavy,10,cash,0,True,1.0,0,0.0,0.0,0.0,9.062995553737872,out_of_sample
+2026-11-30,cash_mode,momentum_heavy,10,cash,0,True,1.0,0,0.0,0.0,0.0,9.062995553737872,out_of_sample
 2018-10-31,defensive_mode,momentum_heavy,10,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,momentum_heavy,10,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,momentum_heavy,10,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -1357,6 +1360,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,momentum_heavy,15,momentum_heavy,15,False,1.0,15,-0.054323000870792684,0.002,-0.056323000870792686,8.356192731583308,out_of_sample
 2026-09-30,cash_mode,momentum_heavy,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.356192731583308,out_of_sample
 2026-10-31,cash_mode,momentum_heavy,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.356192731583308,out_of_sample
+2026-11-30,cash_mode,momentum_heavy,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.356192731583308,out_of_sample
 2018-10-31,defensive_mode,momentum_heavy,15,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,momentum_heavy,15,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,momentum_heavy,15,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -1745,6 +1749,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,volume_heavy,3,volume_heavy,3,False,1.0,3,-0.05449743924195494,0.002,-0.05649743924195494,4.6111996893750815,out_of_sample
 2026-09-30,cash_mode,volume_heavy,3,cash,0,True,1.0,0,0.0,0.0,0.0,4.6111996893750815,out_of_sample
 2026-10-31,cash_mode,volume_heavy,3,cash,0,True,1.0,0,0.0,0.0,0.0,4.6111996893750815,out_of_sample
+2026-11-30,cash_mode,volume_heavy,3,cash,0,True,1.0,0,0.0,0.0,0.0,4.6111996893750815,out_of_sample
 2018-10-31,defensive_mode,volume_heavy,3,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,volume_heavy,3,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,volume_heavy,3,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -2133,6 +2138,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,volume_heavy,5,volume_heavy,5,False,1.0,5,-0.0731057034276976,0.002,-0.0751057034276976,5.947936903763148,out_of_sample
 2026-09-30,cash_mode,volume_heavy,5,cash,0,True,1.0,0,0.0,0.0,0.0,5.947936903763148,out_of_sample
 2026-10-31,cash_mode,volume_heavy,5,cash,0,True,1.0,0,0.0,0.0,0.0,5.947936903763148,out_of_sample
+2026-11-30,cash_mode,volume_heavy,5,cash,0,True,1.0,0,0.0,0.0,0.0,5.947936903763148,out_of_sample
 2018-10-31,defensive_mode,volume_heavy,5,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,volume_heavy,5,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,volume_heavy,5,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -2521,6 +2527,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,volume_heavy,10,volume_heavy,10,False,1.0,10,-0.0586612675507408,0.002,-0.060661267550740805,8.91072599247205,out_of_sample
 2026-09-30,cash_mode,volume_heavy,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.91072599247205,out_of_sample
 2026-10-31,cash_mode,volume_heavy,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.91072599247205,out_of_sample
+2026-11-30,cash_mode,volume_heavy,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.91072599247205,out_of_sample
 2018-10-31,defensive_mode,volume_heavy,10,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,volume_heavy,10,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,volume_heavy,10,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -2909,6 +2916,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,volume_heavy,15,volume_heavy,15,False,1.0,15,-0.052325318893743665,0.002,-0.05432531889374367,8.59072676310052,out_of_sample
 2026-09-30,cash_mode,volume_heavy,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.59072676310052,out_of_sample
 2026-10-31,cash_mode,volume_heavy,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.59072676310052,out_of_sample
+2026-11-30,cash_mode,volume_heavy,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.59072676310052,out_of_sample
 2018-10-31,defensive_mode,volume_heavy,15,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,volume_heavy,15,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,volume_heavy,15,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -3297,6 +3305,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,low_volatility,3,low_volatility,3,False,1.0,3,-0.027357535705443376,0.002,-0.029357535705443374,10.146727664783509,out_of_sample
 2026-09-30,cash_mode,low_volatility,3,cash,0,True,1.0,0,0.0,0.0,0.0,10.146727664783509,out_of_sample
 2026-10-31,cash_mode,low_volatility,3,cash,0,True,1.0,0,0.0,0.0,0.0,10.146727664783509,out_of_sample
+2026-11-30,cash_mode,low_volatility,3,cash,0,True,1.0,0,0.0,0.0,0.0,10.146727664783509,out_of_sample
 2018-10-31,defensive_mode,low_volatility,3,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,low_volatility,3,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,low_volatility,3,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -3685,6 +3694,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,low_volatility,5,low_volatility,5,False,1.0,5,-0.037610294826231835,0.002,-0.03961029482623184,8.20740406750663,out_of_sample
 2026-09-30,cash_mode,low_volatility,5,cash,0,True,1.0,0,0.0,0.0,0.0,8.20740406750663,out_of_sample
 2026-10-31,cash_mode,low_volatility,5,cash,0,True,1.0,0,0.0,0.0,0.0,8.20740406750663,out_of_sample
+2026-11-30,cash_mode,low_volatility,5,cash,0,True,1.0,0,0.0,0.0,0.0,8.20740406750663,out_of_sample
 2018-10-31,defensive_mode,low_volatility,5,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,low_volatility,5,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,low_volatility,5,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -4073,6 +4083,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,low_volatility,10,low_volatility,10,False,1.0,10,-0.05438493870684298,0.002,-0.05638493870684298,8.385330573079234,out_of_sample
 2026-09-30,cash_mode,low_volatility,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.385330573079234,out_of_sample
 2026-10-31,cash_mode,low_volatility,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.385330573079234,out_of_sample
+2026-11-30,cash_mode,low_volatility,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.385330573079234,out_of_sample
 2018-10-31,defensive_mode,low_volatility,10,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,low_volatility,10,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,low_volatility,10,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -4461,6 +4472,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,low_volatility,15,low_volatility,15,False,1.0,15,-0.06150073632906739,0.002,-0.06350073632906739,8.166522567840145,out_of_sample
 2026-09-30,cash_mode,low_volatility,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.166522567840145,out_of_sample
 2026-10-31,cash_mode,low_volatility,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.166522567840145,out_of_sample
+2026-11-30,cash_mode,low_volatility,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.166522567840145,out_of_sample
 2018-10-31,defensive_mode,low_volatility,15,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,low_volatility,15,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,low_volatility,15,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -4849,6 +4861,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,trend_following,3,trend_following,3,False,1.0,3,-0.011686970663348265,0.002,-0.013686970663348265,8.611538013180255,out_of_sample
 2026-09-30,cash_mode,trend_following,3,cash,0,True,1.0,0,0.0,0.0,0.0,8.611538013180255,out_of_sample
 2026-10-31,cash_mode,trend_following,3,cash,0,True,1.0,0,0.0,0.0,0.0,8.611538013180255,out_of_sample
+2026-11-30,cash_mode,trend_following,3,cash,0,True,1.0,0,0.0,0.0,0.0,8.611538013180255,out_of_sample
 2018-10-31,defensive_mode,trend_following,3,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,trend_following,3,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,trend_following,3,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -5237,6 +5250,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,trend_following,5,trend_following,5,False,1.0,5,-0.05079843448203521,0.002,-0.05279843448203521,9.952625792614219,out_of_sample
 2026-09-30,cash_mode,trend_following,5,cash,0,True,1.0,0,0.0,0.0,0.0,9.952625792614219,out_of_sample
 2026-10-31,cash_mode,trend_following,5,cash,0,True,1.0,0,0.0,0.0,0.0,9.952625792614219,out_of_sample
+2026-11-30,cash_mode,trend_following,5,cash,0,True,1.0,0,0.0,0.0,0.0,9.952625792614219,out_of_sample
 2018-10-31,defensive_mode,trend_following,5,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,trend_following,5,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,trend_following,5,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -5625,6 +5639,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,trend_following,10,trend_following,10,False,1.0,10,-0.057070704214923454,0.002,-0.059070704214923456,8.725884808418057,out_of_sample
 2026-09-30,cash_mode,trend_following,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.725884808418057,out_of_sample
 2026-10-31,cash_mode,trend_following,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.725884808418057,out_of_sample
+2026-11-30,cash_mode,trend_following,10,cash,0,True,1.0,0,0.0,0.0,0.0,8.725884808418057,out_of_sample
 2018-10-31,defensive_mode,trend_following,10,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,trend_following,10,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,trend_following,10,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -6013,6 +6028,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,trend_following,15,trend_following,15,False,1.0,15,-0.052325318893743665,0.002,-0.05432531889374367,8.4161144598287,out_of_sample
 2026-09-30,cash_mode,trend_following,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.4161144598287,out_of_sample
 2026-10-31,cash_mode,trend_following,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.4161144598287,out_of_sample
+2026-11-30,cash_mode,trend_following,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.4161144598287,out_of_sample
 2018-10-31,defensive_mode,trend_following,15,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,trend_following,15,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,trend_following,15,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -6401,6 +6417,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,mixed_model,3,mixed_model,3,False,1.0,3,-0.011686970663348265,0.002,-0.013686970663348265,7.107266006397572,out_of_sample
 2026-09-30,cash_mode,mixed_model,3,cash,0,True,1.0,0,0.0,0.0,0.0,7.107266006397572,out_of_sample
 2026-10-31,cash_mode,mixed_model,3,cash,0,True,1.0,0,0.0,0.0,0.0,7.107266006397572,out_of_sample
+2026-11-30,cash_mode,mixed_model,3,cash,0,True,1.0,0,0.0,0.0,0.0,7.107266006397572,out_of_sample
 2018-10-31,defensive_mode,mixed_model,3,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,mixed_model,3,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,mixed_model,3,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -6789,6 +6806,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,mixed_model,5,mixed_model,5,False,1.0,5,-0.05079843448203521,0.002,-0.05279843448203521,11.241459071203474,out_of_sample
 2026-09-30,cash_mode,mixed_model,5,cash,0,True,1.0,0,0.0,0.0,0.0,11.241459071203474,out_of_sample
 2026-10-31,cash_mode,mixed_model,5,cash,0,True,1.0,0,0.0,0.0,0.0,11.241459071203474,out_of_sample
+2026-11-30,cash_mode,mixed_model,5,cash,0,True,1.0,0,0.0,0.0,0.0,11.241459071203474,out_of_sample
 2018-10-31,defensive_mode,mixed_model,5,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,mixed_model,5,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,mixed_model,5,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -7177,6 +7195,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,mixed_model,10,mixed_model,10,False,1.0,10,-0.0586612675507408,0.002,-0.060661267550740805,9.793889934766769,out_of_sample
 2026-09-30,cash_mode,mixed_model,10,cash,0,True,1.0,0,0.0,0.0,0.0,9.793889934766769,out_of_sample
 2026-10-31,cash_mode,mixed_model,10,cash,0,True,1.0,0,0.0,0.0,0.0,9.793889934766769,out_of_sample
+2026-11-30,cash_mode,mixed_model,10,cash,0,True,1.0,0,0.0,0.0,0.0,9.793889934766769,out_of_sample
 2018-10-31,defensive_mode,mixed_model,10,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,mixed_model,10,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,mixed_model,10,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
@@ -7565,6 +7584,7 @@ date,policy,base_model,base_portfolio_size,active_model,active_portfolio_size,bi
 2026-08-31,cash_mode,mixed_model,15,mixed_model,15,False,1.0,15,-0.052325318893743665,0.002,-0.05432531889374367,8.139234455736371,out_of_sample
 2026-09-30,cash_mode,mixed_model,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.139234455736371,out_of_sample
 2026-10-31,cash_mode,mixed_model,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.139234455736371,out_of_sample
+2026-11-30,cash_mode,mixed_model,15,cash,0,True,1.0,0,0.0,0.0,0.0,8.139234455736371,out_of_sample
 2018-10-31,defensive_mode,mixed_model,15,low_volatility,5,True,1.0,5,0.01926228965833445,0.002,0.01726228965833445,1.0172622896583345,train
 2018-11-30,defensive_mode,mixed_model,15,low_volatility,5,True,1.0,5,-0.04190605239837988,0.002,-0.04390605239837988,0.9725983182656999,train
 2018-12-31,defensive_mode,mixed_model,15,low_volatility,5,True,1.0,5,0.16106629551178173,0.002,0.15906629551178172,1.1273059297732135,train
