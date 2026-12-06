@@ -11,10 +11,10 @@ This report evaluates performance in both TL and USD terms. USD performance is e
 
 ## Paper Portfolio TL / USD
 
-- Latest portfolio value TL: 49,948,170.03
-- Portfolio TL return: 2100.36%
+- Latest portfolio value TL: 85,454,009.48
+- Portfolio TL return: 3664.49%
 - USDTRY return over paper period: 11.08%
-- Portfolio USD return: 1880.85%
+- Portfolio USD return: 3288.95%
 - Benchmark TL return: -20.30%
 
 ## Best Model TL / USD
