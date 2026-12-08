@@ -4,20 +4,20 @@ This is a research-only paper trading tracker. It does not place trades and does
 
 ## Portfolio Metrics
 
-- Portfolio value: 120959848.93
-- Cash: 71011678.90
-- Benchmark value: 79703.01
-- Total return: 120859.85%
-- Benchmark return: -20.30%
-- Annualized return: 113086833.22%
+- Portfolio value: 119950606.70
+- Cash: 73729184.95
+- Benchmark value: 78023.94
+- Total return: 119850.61%
+- Benchmark return: -21.98%
+- Annualized return: 89185433.64%
 - Max drawdown: -9.05%
-- Win rate: 38.57%
-- Realized PnL: 1622995.59
-- Unrealized PnL: -738541.40
+- Win rate: 38.03%
+- Realized PnL: 1434156.90
+- Unrealized PnL: -1558944.94
 
 ## Current Recommendation Context
 
-- Snapshot date: 2026-12-04
+- Snapshot date: 2026-12-07
 - Active model: low_volatility
 - Active portfolio size: 5
 - Regime status: BELOW_MA200_DEFENSIVE
@@ -26,9 +26,8 @@ This is a research-only paper trading tracker. It does not place trades and does
 
 | symbol   | entry_date   |   entry_price |   current_price |    quantity |   entry_value |   current_value |   unrealized_pnl |   return_pct |   holding_days |
 |:---------|:-------------|--------------:|----------------:|------------:|--------------:|----------------:|-----------------:|-------------:|---------------:|
-| KCHOL.IS | 2026-07-16   |      197.0000 |        188.5000 |  14753.0190 |  2906344.7397 |    2780944.0784 |     -125400.6614 |      -0.0431 |            141 |
-| FROTO.IS | 2026-09-24   |       77.4000 |         66.8000 |  57843.4747 |  4477085.0278 |    3863944.2845 |     -613140.7432 |      -0.1370 |             71 |
-| BIMAS.IS | 2026-12-04   |      373.0000 |        373.0000 | 116094.5889 | 43303281.6711 |   43303281.6711 |           0.0000 |       0.0000 |              0 |
+| FROTO.IS | 2026-09-24   |       77.4000 |         65.0000 |  57843.4747 |  4477085.0278 |    3759825.8536 |     -717259.1742 |      -0.1602 |             74 |
+| BIMAS.IS | 2026-12-04   |      373.0000 |        365.7500 | 116094.5889 | 43303281.6711 |   42461595.9014 |     -841685.7697 |      -0.0194 |              3 |
 
 ## Closed Positions
 
@@ -59,7 +58,6 @@ This is a research-only paper trading tracker. It does not place trades and does
 
 | date       |   portfolio_value |          cash |   active_position_value |   realized_pnl |   unrealized_pnl |   total_return |   benchmark_value |   benchmark_return |   active_positions |
 |:-----------|------------------:|--------------:|------------------------:|---------------:|-----------------:|---------------:|------------------:|-------------------:|-------------------:|
-| 2026-10-26 |     35891038.3926 |        0.0000 |           35891038.3926 |   -333765.5180 |    -1367736.0562 |       357.9104 |        81377.6999 |            -0.1862 |                  6 |
 | 2026-10-27 |     35561016.8216 |        0.0000 |           35561016.8216 |   -333765.5180 |    -1697757.6273 |       354.6102 |        81370.4028 |            -0.1863 |                  6 |
 | 2026-10-28 |     35493015.1608 |        0.0000 |           35493015.1608 |   -333765.5180 |    -1765759.2881 |       353.9302 |        81475.4845 |            -0.1852 |                  6 |
 | 2026-10-30 |     34562557.2348 |        0.0000 |           34562557.2348 |   -468568.1026 |    -2561414.6295 |       344.6256 |        78514.2995 |            -0.2149 |                  6 |
@@ -83,3 +81,4 @@ This is a research-only paper trading tracker. It does not place trades and does
 | 2026-12-01 |     50486746.9061 |        0.0000 |           50486746.9061 |   1847962.9249 |     -424931.8658 |       503.8675 |        81294.5097 |            -0.1871 |                  5 |
 | 2026-12-02 |     50198969.4006 |  7797442.2221 |           42401527.1785 |   1784740.4204 |     -649486.8668 |       500.9897 |        81053.7041 |            -0.1895 |                  4 |
 | 2026-12-04 |    120959848.9320 | 71011678.8980 |           49948170.0340 |   1622995.5915 |     -738541.4046 |      1208.5985 |        79703.0064 |            -0.2030 |                  3 |
+| 2026-12-07 |    119950606.7047 | 73729184.9498 |           46221421.7549 |   1434156.9035 |    -1558944.9439 |      1198.5061 |        78023.9375 |            -0.2198 |                  2 |
