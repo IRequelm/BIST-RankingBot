@@ -4,20 +4,20 @@ This is a research-only paper trading tracker. It does not place trades and does
 
 ## Portfolio Metrics
 
-- Portfolio value: 120882734.95
+- Portfolio value: 121303178.34
 - Cash: 0.00
-- Benchmark value: 78898.13
-- Total return: 120782.73%
-- Benchmark return: -21.10%
-- Annualized return: 78418034.04%
+- Benchmark value: 79097.34
+- Total return: 121203.18%
+- Benchmark return: -20.90%
+- Annualized return: 73550287.96%
 - Max drawdown: -9.05%
 - Win rate: 37.50%
 - Realized PnL: 653270.00
-- Unrealized PnL: 154070.21
+- Unrealized PnL: 574513.59
 
 ## Current Recommendation Context
 
-- Snapshot date: 2026-12-09
+- Snapshot date: 2026-12-10
 - Active model: low_volatility
 - Active portfolio size: 5
 - Regime status: BELOW_MA200_DEFENSIVE
@@ -26,8 +26,8 @@ This is a research-only paper trading tracker. It does not place trades and does
 
 | symbol   | entry_date   |   entry_price |   current_price |    quantity |   entry_value |   current_value |   unrealized_pnl |   return_pct |   holding_days |
 |:---------|:-------------|--------------:|----------------:|------------:|--------------:|----------------:|-----------------:|-------------:|---------------:|
-| BIMAS.IS | 2026-12-04   |      373.0000 |        377.2500 | 116094.5889 | 43303281.6711 |   43796683.6741 |      493402.0030 |       0.0114 |              5 |
-| GARAN.IS | 2026-12-08   |      136.9000 |        136.3000 | 565561.6254 | 77425383.0695 |   77086051.2721 |     -339331.7974 |      -0.0044 |              1 |
+| BIMAS.IS | 2026-12-04   |      373.0000 |        376.0000 | 116094.5889 | 43303281.6711 |   43651565.4379 |      348283.7668 |       0.0080 |              6 |
+| GARAN.IS | 2026-12-08   |      136.9000 |        137.3000 | 565561.6254 | 77425383.0695 |   77651612.8975 |      226229.8280 |       0.0029 |              2 |
 
 ## Closed Positions
 
@@ -58,7 +58,6 @@ This is a research-only paper trading tracker. It does not place trades and does
 
 | date       |   portfolio_value |          cash |   active_position_value |   realized_pnl |   unrealized_pnl |   total_return |   benchmark_value |   benchmark_return |   active_positions |
 |:-----------|------------------:|--------------:|------------------------:|---------------:|-----------------:|---------------:|------------------:|-------------------:|-------------------:|
-| 2026-10-30 |     34562557.2348 |        0.0000 |           34562557.2348 |   -468568.1026 |    -2561414.6295 |       344.6256 |        78514.2995 |            -0.2149 |                  6 |
 | 2026-11-02 |     35340653.5331 |        0.0000 |           35340653.5331 |   -468568.1026 |    -1783318.3311 |       352.4065 |        79989.0557 |            -0.2001 |                  6 |
 | 2026-11-04 |     40864194.7551 |  3792767.3844 |           37071427.3707 |   -471330.4969 |      -49782.0993 |       407.6419 |        83757.2943 |            -0.1624 |                  6 |
 | 2026-11-05 |     41407853.5068 |   154881.0792 |           41252972.4276 |   -481704.4368 |      349369.5131 |       413.0785 |        82700.6699 |            -0.1730 |                  6 |
@@ -82,3 +81,4 @@ This is a research-only paper trading tracker. It does not place trades and does
 | 2026-12-07 |    119950606.7047 | 73729184.9498 |           46221421.7549 |   1434156.9035 |    -1558944.9439 |      1198.5061 |        78023.9375 |            -0.2198 |                  2 |
 | 2026-12-08 |    120641593.7989 |        0.0000 |          120641593.7989 |    653269.9955 |      -87070.9417 |      1205.4159 |        77826.1807 |            -0.2217 |                  2 |
 | 2026-12-09 |    120882734.9461 |        0.0000 |          120882734.9461 |    653269.9955 |      154070.2056 |      1207.8273 |        78898.1334 |            -0.2110 |                  2 |
+| 2026-12-10 |    121303178.3354 |        0.0000 |          121303178.3354 |    653269.9955 |      574513.5948 |      1212.0318 |        79097.3438 |            -0.2090 |                  2 |
