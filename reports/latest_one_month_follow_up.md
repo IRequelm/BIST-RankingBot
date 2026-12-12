@@ -1,6 +1,6 @@
 # Bir Aylık Takip Raporu
 
-- Rapor Tarihi: 2026-12-10
+- Rapor Tarihi: 2026-12-11
 - Takip Modu: Sabit portföy
 - Başlangıç Tarihi: 2026-06-01
 - Strateji: Top3 Ranking Only
@@ -9,18 +9,18 @@
 - Güncel Rejim Durumu: BELOW_MA200_DEFENSIVE
 - Başlangıç Değeri: 100,000.00 TL
 - Seçilen Hisseler: EREGL.IS, SISE.IS, BIMAS.IS
-- Portföy Toplam Getiri: -18.37%
-- BIST100 Getiri: -20.90%
-- BIST100'e Göre Fark: 2.54%
+- Portföy Toplam Getiri: -19.56%
+- BIST100 Getiri: -21.37%
+- BIST100'e Göre Fark: 1.81%
 - Durum: Zararda / BIST Üstü
 
 ## Pozisyonlar
 
 | Hisse    |   Ağırlık % |   Başlangıç Fiyatı |   Güncel Fiyat |   Getiri % |   Başlangıç Tutarı |   Güncel Tutar |   Kar/Zarar TL |
 |:---------|------------:|-------------------:|---------------:|-----------:|-------------------:|---------------:|---------------:|
-| EREGL.IS |      0.3333 |            40.0000 |        30.8800 |    -0.2280 |         33333.3333 |     25733.3326 |     -7600.0007 |
-| SISE.IS  |      0.3333 |            45.5000 |        30.2200 |    -0.3358 |         33333.3333 |     22139.1936 |    -11194.1397 |
-| BIMAS.IS |      0.3333 |           371.2500 |       376.0000 |     0.0128 |         33333.3333 |     33759.8204 |       426.4871 |
+| EREGL.IS |      0.3333 |            40.0000 |        30.2200 |    -0.2445 |         33333.3333 |     25183.3328 |     -8150.0006 |
+| SISE.IS  |      0.3333 |            45.5000 |        29.3800 |    -0.3543 |         33333.3333 |     21523.8089 |    -11809.5244 |
+| BIMAS.IS |      0.3333 |           371.2500 |       375.7500 |     0.0121 |         33333.3333 |     33737.3737 |       404.0404 |
 
 ## Notlar
 
