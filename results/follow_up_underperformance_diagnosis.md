@@ -2,9 +2,9 @@
 
 - Start date: 2026-06-01
 - Starting portfolio: EREGL.IS, SISE.IS, BIMAS.IS
-- Current portfolio return: -17.95%
+- Current portfolio return: -18.17%
 - BIST100 return: -20.55%
-- Excess return: 2.60%
+- Excess return: 2.38%
 
 ## Per-Stock Contribution
 
@@ -12,7 +12,7 @@
 |:---------|:-----------------|---------:|--------------:|----------------:|---------:|-------------------------:|
 | EREGL.IS | Steel            |   0.3333 |       40.0000 |         30.1800 |  -0.2455 |                  -0.0818 |
 | SISE.IS  | Glass/Industrial |   0.3333 |       45.5000 |         30.1200 |  -0.3380 |                  -0.1127 |
-| BIMAS.IS | Retail           |   0.3333 |      371.2500 |        388.0000 |   0.0451 |                   0.0150 |
+| BIMAS.IS | Retail           |   0.3333 |      371.2500 |        385.5490 |   0.0385 |                   0.0128 |
 
 ## Universe Leaders During Follow-Up
 

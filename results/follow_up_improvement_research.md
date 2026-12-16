@@ -15,9 +15,9 @@ This is research-only. Production follow-up tracking remains fixed and still rea
 
 ## Decision
 
-- Did weekly rebalance improve excess return? Recent yes, historical no, so rejected. Historical excess CAGR delta vs baseline: -23.25%; recent excess delta: 1.92%.
-- Did relative strength improve excess return? Recent yes, historical no, so rejected. Historical excess CAGR delta vs baseline: -16.23%; recent excess delta: 17.93%.
-- Did benchmark-aware selection improve excess return? Recent yes, historical no, so rejected. Historical excess CAGR delta vs baseline: -20.35%; recent excess delta: 11.97%.
+- Did weekly rebalance improve excess return? Recent yes, historical no, so rejected. Historical excess CAGR delta vs baseline: -23.25%; recent excess delta: 2.14%.
+- Did relative strength improve excess return? Recent yes, historical no, so rejected. Historical excess CAGR delta vs baseline: -16.23%; recent excess delta: 18.15%.
+- Did benchmark-aware selection improve excess return? Recent yes, historical no, so rejected. Historical excess CAGR delta vs baseline: -20.35%; recent excess delta: 12.19%.
 - Did any policy beat BIST100 robustly? No under the current acceptance filter.
 - Next paper-trading candidate: none. No policy passed both historical and recent acceptance criteria.
 - Current one-month fixed hold should be kept for tracking, while weekly/relative-strength variants remain research-only.
