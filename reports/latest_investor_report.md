@@ -1,7 +1,7 @@
 # BIST RankingBot Aylık Yatırımcı Raporu - 2026-12-15
 
 - Rapor Tarihi: 2026-12-15
-- Son Güncelleme: 2026-12-16 12:57
+- Son Güncelleme: 2026-12-17 07:52
 
 ## Yönetici Özeti
 
@@ -22,20 +22,20 @@ Cash allocation %: %40
 
 |   Rank | Stock    | Action   |   Weight % |   Allocation TL |   Expected Return % |   Expected Return TL |   Target Price |   Stop Price |   Risk/Reward | Conviction   |
 |-------:|:---------|:---------|-----------:|----------------:|--------------------:|---------------------:|---------------:|-------------:|--------------:|:-------------|
-|      1 | BIMAS.IS | AL       |     0.2411 |      24110.3929 |              0.0391 |             942.1735 |       408.6172 |     373.5875 |        0.7815 | MEDIUM       |
-|      2 | TCELL.IS | AL       |     0.1838 |      18381.8039 |              0.0189 |             347.5345 |        83.6013 |      77.9475 |        0.3781 | LOW          |
-|      3 | KCHOL.IS | AL       |     0.1751 |      17507.8032 |              0.0086 |             151.0630 |       182.5617 |     171.9500 |        0.1726 | LOW          |
+|      1 | BIMAS.IS | AL       |     0.2411 |      24110.3866 |              0.0391 |             942.1733 |       408.6172 |     373.5875 |        0.7815 | MEDIUM       |
+|      2 | TCELL.IS | AL       |     0.1838 |      18381.7991 |              0.0189 |             347.5344 |        83.6013 |      77.9475 |        0.3781 | LOW          |
+|      3 | KCHOL.IS | AL       |     0.1751 |      17507.8143 |              0.0086 |             151.0671 |       182.5618 |     171.9500 |        0.1726 | LOW          |
 |      4 | CASH     | CASH     |     0.4000 |      40000.0000 |              0.0000 |               0.0000 |                |              |               | CASH         |
 
 ## Portföy Önerisi
 
 |   Sıra | Hisse    | Aksiyon   |   Giriş Fiyatı |   Hedef Alt % |   Hedef Orta % |   Hedef Üst % |   Hedef Alt Fiyat |   Hedef Orta Fiyat |   Hedef Üst Fiyat |   Stop / Risk Fiyatı | Öneri Kalitesi   |   Güven Puanı | Ana Sebep                                                        | Risk Notu                                                                  |
 |-------:|:---------|:----------|---------------:|--------------:|---------------:|--------------:|------------------:|-------------------:|------------------:|---------------------:|:-----------------|--------------:|:-----------------------------------------------------------------|:---------------------------------------------------------------------------|
-|      1 | BIMAS.IS | AL        |       393.2500 |       -0.0419 |         0.0391 |        0.0788 |          376.7550 |           408.6172 |          424.2332 |             373.5875 | MEDIUM           |       82.4600 | 6A momentum pozitif; trend desteği var; volatilite görece düşük  | Risk sinyali sınırlı                                                       |
+|      1 | BIMAS.IS | AL        |       393.2500 |       -0.0419 |         0.0391 |        0.0788 |          376.7549 |           408.6172 |          424.2331 |             373.5875 | MEDIUM           |       82.4600 | 6A momentum pozitif; trend desteği var; volatilite görece düşük  | Risk sinyali sınırlı                                                       |
 |      2 | GARAN.IS | SAT       |       137.3000 |       -0.0538 |        -0.0083 |        0.1264 |          129.9196 |           136.1619 |          154.6584 |             129.9196 | LOW              |       82.4600 | 3A momentum destekli; trend desteği var; volatilite görece düşük | kisa vadeli momentum negatif; alt bant riski belirgin                      |
 |      3 | THYAO.IS | SAT       |       337.5000 |       -0.0479 |        -0.0140 |        0.1281 |          321.3444 |           332.7631 |          380.7384 |             320.6250 | LOW              |       82.4600 | 6A momentum pozitif; 3A momentum destekli; trend desteği var     | Risk sinyali sınırlı                                                       |
 |      4 | TCELL.IS | AL        |        82.0500 |       -0.0320 |         0.0189 |        0.0657 |           79.4221 |            83.6013 |           87.4382 |              77.9475 | LOW              |       82.4600 | volatilite görece düşük                                          | kisa vadeli momentum negatif; trend desteği zayıf                          |
-|      5 | KCHOL.IS | AL        |       181.0000 |       -0.0273 |         0.0086 |        0.0823 |          176.0502 |           182.5617 |          195.8954 |             171.9500 | LOW              |       82.4600 | volatilite görece düşük                                          | kisa vadeli momentum negatif; trend desteği zayıf                          |
+|      5 | KCHOL.IS | AL        |       181.0000 |       -0.0273 |         0.0086 |        0.0823 |          176.0502 |           182.5618 |          195.8953 |             171.9500 | LOW              |       82.4600 | volatilite görece düşük                                          | kisa vadeli momentum negatif; trend desteği zayıf                          |
 |     10 | ARCLK.IS | SAT       |        58.7500 |       -0.0853 |        -0.0198 |        0.0968 |           53.7411 |            57.5878 |           64.4387 |              53.7411 | LOW              |       82.4600 | volatilite görece düşük                                          | kisa vadeli momentum negatif; trend desteği zayıf; alt bant riski belirgin |
 |     14 | FROTO.IS | SAT       |        61.4000 |       -0.0367 |        -0.0083 |        0.0660 |           59.1450 |            60.8905 |           65.4496 |              58.3300 | LOW              |       82.4600 | volatilite görece düşük                                          | kisa vadeli momentum negatif; trend desteği zayıf                          |
 |     15 | EREGL.IS | SAT       |        30.0200 |       -0.0737 |        -0.0095 |        0.1034 |           27.8066 |            29.7338 |           33.1228 |              27.8066 | LOW              |       82.4600 | hacim artışı var                                                 | kisa vadeli momentum negatif; trend desteği zayıf; alt bant riski belirgin |
@@ -99,8 +99,8 @@ Cash allocation %: %40
 
 | Gösterge               | Değer                                                        |
 |:-----------------------|:-------------------------------------------------------------|
-| BIST100 Güncel Kapanış | 10888.2998046875                                             |
-| BIST100 MA200          | 13239.22251953125                                            |
+| BIST100 Güncel Kapanış | 10707.7998046875                                             |
+| BIST100 MA200          | 13208.802514648438                                           |
 | Risk ON / Risk OFF     | Risk OFF                                                     |
 | Aktif Model            | low_volatility                                               |
 | Güven Puanı            | 82.46                                                        |
@@ -110,7 +110,7 @@ Cash allocation %: %40
 
 | Aktif Pozisyon   | Giriş Tarihi   |   Giriş Fiyatı |   Güncel Fiyat |   Getiri % |   Gerçekleşmemiş PnL |   Portföy Değeri |   Benchmark Getirisi |
 |:-----------------|:---------------|---------------:|---------------:|-----------:|---------------------:|-----------------:|---------------------:|
-| BIMAS.IS         | 2026-12-04     |       373.0000 |       393.2500 |     0.0543 |         2350915.4258 |   285870281.1549 |              -0.2055 |
-| KCHOL.IS         | 2026-12-11     |       178.6000 |       181.0000 |     0.0134 |          527433.9508 |   285870281.1549 |              -0.2055 |
-| PGSUS.IS         | 2026-12-14     |       159.2000 |       165.4000 |     0.0389 |         3835288.4846 |   285870281.1549 |              -0.2055 |
-| TCELL.IS         | 2026-12-15     |        82.0500 |        82.0500 |     0.0000 |               0.0000 |   285870281.1549 |              -0.2055 |
+| BIMAS.IS         | 2026-12-04     |       373.0000 |       393.2500 |     0.0543 |         2350915.4258 |   383993307.7563 |              -0.2049 |
+| KCHOL.IS         | 2026-12-11     |       178.6000 |       181.0000 |     0.0134 |          527433.9508 |   383993307.7563 |              -0.2049 |
+| PGSUS.IS         | 2026-12-14     |       159.2000 |       165.4000 |     0.0389 |         3835288.4846 |   383993307.7563 |              -0.2049 |
+| TCELL.IS         | 2026-12-15     |        82.0500 |        82.0500 |     0.0000 |               0.0000 |   383993307.7563 |              -0.2049 |

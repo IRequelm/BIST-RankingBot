@@ -10,8 +10,8 @@
 - Başlangıç Değeri: 100,000.00 TL
 - Seçilen Hisseler: EREGL.IS, SISE.IS, BIMAS.IS
 - Portföy Toplam Getiri: -17.56%
-- BIST100 Getiri: -20.55%
-- BIST100'e Göre Fark: 2.98%
+- BIST100 Getiri: -21.86%
+- BIST100'e Göre Fark: 4.30%
 - Durum: Zararda / BIST Üstü
 
 ## Pozisyonlar

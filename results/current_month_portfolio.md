@@ -4,10 +4,10 @@
 - Base model: volume_heavy Top10
 - Active model: low_volatility Top5
 - Snapshot date: 2026-12-15
-- BIST100 date: 2026-12-14
+- BIST100 date: 2026-12-16
 - Regime status: BELOW_MA200_DEFENSIVE
-- BIST100 close: 10888.30
-- BIST100 MA200: 13239.22
+- BIST100 close: 10707.80
+- BIST100 MA200: 13208.80
 - BIST100 below MA200: True
 - Confidence score: 82.46/100
 - Minimum BUY expected return floor: 0.00%
