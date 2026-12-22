@@ -5,17 +5,17 @@ This report evaluates performance in both TL and USD terms. USD performance is e
 ## Cash Allocation
 
 - Minimum BUY expected return: 0.00%
-- BUY candidates meeting threshold: 3
+- BUY candidates meeting threshold: 2
 - Active portfolio slot count: 5
-- Implied CASH weight when using equal opportunity slots: 40.00%
+- Implied CASH weight when using equal opportunity slots: 60.00%
 
 ## Paper Portfolio TL / USD
 
-- Latest portfolio value TL: 382,317,991.71
-- Portfolio TL return: 16742.20%
-- USDTRY return over paper period: 11.67%
-- Portfolio USD return: 14981.52%
-- Benchmark TL return: -20.52%
+- Latest portfolio value TL: 386,618,657.06
+- Portfolio TL return: 16931.66%
+- USDTRY return over paper period: 12.00%
+- Portfolio USD return: 15106.53%
+- Benchmark TL return: -19.66%
 
 ## Best Model TL / USD
 
@@ -25,8 +25,8 @@ This report evaluates performance in both TL and USD terms. USD performance is e
 
 | metric             |      TL |     USD |   USDTRY |
 |:-------------------|--------:|--------:|---------:|
-| total_return       | 19.2310 |  0.7799 |  10.3667 |
-| avg_monthly_return |  0.0346 |  0.0109 |   0.0258 |
+| total_return       | 19.5186 |  0.8051 |  10.3667 |
+| avg_monthly_return |  0.0348 |  0.0110 |   0.0258 |
 | max_drawdown       | -0.3455 | -0.4140 |  -0.2322 |
 | win_rate           |  0.6176 |  0.5000 |          |
 
@@ -34,4 +34,4 @@ Interpretation: USD return converts TL strategy returns by the monthly USDTRY ch
 
 ## Market Reference
 
-- Latest BIST100 close: 11,010.00
+- Latest BIST100 close: 11,098.00
