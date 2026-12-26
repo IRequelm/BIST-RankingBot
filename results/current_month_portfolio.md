@@ -3,70 +3,70 @@
 - Policy: defensive_mode
 - Base model: volume_heavy Top10
 - Active model: low_volatility Top5
-- Snapshot date: 2026-12-23
-- BIST100 date: 2026-12-24
+- Snapshot date: 2026-12-24
+- BIST100 date: 2026-12-25
 - Regime status: BELOW_MA200_DEFENSIVE
-- BIST100 close: 11094.40
-- BIST100 MA200: 13144.60
+- BIST100 close: 11073.50
+- BIST100 MA200: 13136.46
 - BIST100 below MA200: True
-- Confidence score: 81.70/100
+- Confidence score: 81.66/100
 - Minimum BUY expected return floor: 0.00%
 - Opportunity filter percentile: 50%
-- Effective BUY threshold: 1.05%
+- Effective BUY threshold: 0.55%
 
 ## Recommended Portfolio
 
 |   rank | symbol   |   score | action   |   expected_return_low |   expected_return_mid |   expected_return_high |   momentum_1m |   momentum_3m |   momentum_6m |   volume_increase |   above_ma |   volatility |
 |-------:|:---------|--------:|:---------|----------------------:|----------------------:|-----------------------:|--------------:|--------------:|--------------:|------------------:|-----------:|-------------:|
-|      1 | GARAN.IS |  0.7721 | HOLD     |               -0.0475 |                0.0100 |                 0.0932 |       -0.0279 |        0.0765 |        0.0065 |           -0.0566 |     1.0000 |       0.0199 |
-|      2 | BIMAS.IS |  0.7485 | BUY      |               -0.0193 |                0.0190 |                 0.0684 |        0.0672 |       -0.0710 |        0.0550 |            0.0387 |     1.0000 |       0.0205 |
-|      3 | THYAO.IS |  0.6574 | BUY      |               -0.0479 |                0.0436 |                 0.1337 |        0.0577 |        0.1750 |        0.0249 |           -0.1326 |     1.0000 |       0.0237 |
-|      4 | KCHOL.IS |  0.6515 | HOLD     |               -0.0186 |                0.0086 |                 0.0792 |       -0.0415 |       -0.1653 |       -0.0903 |           -0.1379 |     0.0000 |       0.0187 |
-|      5 | SAHOL.IS |  0.6456 | BUY      |               -0.0728 |                0.0105 |                 0.1086 |       -0.0244 |       -0.1599 |       -0.2396 |            0.0627 |     0.0000 |       0.0190 |
+|      1 | GARAN.IS |  0.7838 | BUY      |               -0.0469 |                0.0144 |                 0.0926 |        0.0203 |        0.0840 |        0.0248 |           -0.0874 |     1.0000 |       0.0199 |
+|      2 | BIMAS.IS |  0.7632 | BUY      |               -0.0206 |                0.0190 |                 0.0715 |        0.1043 |       -0.0647 |        0.0773 |            0.0328 |     1.0000 |       0.0206 |
+|      3 | THYAO.IS |  0.6750 | SELL     |               -0.0479 |               -0.0140 |                 0.1281 |        0.0923 |        0.1702 |        0.0342 |           -0.1377 |     1.0000 |       0.0237 |
+|      4 | KCHOL.IS |  0.6294 | BUY      |               -0.0186 |                0.0055 |                 0.0730 |       -0.0099 |       -0.1649 |       -0.0761 |           -0.1475 |     0.0000 |       0.0187 |
+|      5 | SAHOL.IS |  0.6206 | SELL     |               -0.0773 |               -0.0017 |                 0.0843 |        0.0094 |       -0.1524 |       -0.2328 |            0.0173 |     0.0000 |       0.0191 |
 
 ## Top 20 Ranked Stocks
 
 |   rank | symbol   |   score | recommended   | action   |   momentum_1m |   momentum_3m |   momentum_6m |   volume_increase |   above_ma |   volatility |
 |-------:|:---------|--------:|:--------------|:---------|--------------:|--------------:|--------------:|------------------:|-----------:|-------------:|
-|      1 | GARAN.IS |  0.7721 | True          | HOLD     |       -0.0279 |        0.0765 |        0.0065 |           -0.0566 |     1.0000 |       0.0199 |
-|      2 | BIMAS.IS |  0.7485 | True          | BUY      |        0.0672 |       -0.0710 |        0.0550 |            0.0387 |     1.0000 |       0.0205 |
-|      3 | THYAO.IS |  0.6574 | True          | BUY      |        0.0577 |        0.1750 |        0.0249 |           -0.1326 |     1.0000 |       0.0237 |
-|      4 | KCHOL.IS |  0.6515 | True          | HOLD     |       -0.0415 |       -0.1653 |       -0.0903 |           -0.1379 |     0.0000 |       0.0187 |
-|      5 | SAHOL.IS |  0.6456 | True          | BUY      |       -0.0244 |       -0.1599 |       -0.2396 |            0.0627 |     0.0000 |       0.0190 |
-|      6 | TUPRS.IS |  0.6074 | False         | SELL     |        0.0906 |       -0.1351 |        0.6207 |            0.0075 |     1.0000 |       0.0249 |
-|      7 | PGSUS.IS |  0.5985 | False         | EXCLUDE  |        0.0901 |        0.1537 |       -0.0666 |            0.1050 |     1.0000 |       0.0250 |
-|      8 | YKBNK.IS |  0.5809 | False         | SELL     |       -0.1092 |       -0.1087 |       -0.2174 |            0.0709 |     0.0000 |       0.0201 |
-|      9 | TCELL.IS |  0.5397 | False         | EXCLUDE  |       -0.0581 |       -0.1462 |       -0.2343 |           -0.0293 |     0.0000 |       0.0201 |
-|     10 | TOASO.IS |  0.5132 | False         | EXCLUDE  |        0.1745 |        0.0438 |       -0.1023 |            0.1185 |     1.0000 |       0.0320 |
-|     11 | ASELS.IS |  0.4824 | False         | EXCLUDE  |        0.1132 |       -0.0225 |       -0.0056 |           -0.1265 |     0.5000 |       0.0303 |
-|     12 | ARCLK.IS |  0.4338 | False         | EXCLUDE  |       -0.1002 |       -0.3615 |       -0.4697 |           -0.2915 |     0.0000 |       0.0192 |
-|     13 | AKBNK.IS |  0.4309 | False         | EXCLUDE  |       -0.0954 |       -0.1812 |       -0.2511 |           -0.0126 |     0.0000 |       0.0205 |
-|     14 | SISE.IS  |  0.3897 | False         | EXCLUDE  |       -0.0154 |       -0.2146 |       -0.3217 |           -0.0459 |     0.0000 |       0.0222 |
-|     15 | FROTO.IS |  0.3721 | False         | EXCLUDE  |       -0.0899 |       -0.1780 |       -0.2624 |           -0.0462 |     0.0000 |       0.0237 |
-|     16 | PETKM.IS |  0.3103 | False         | SELL     |       -0.0181 |       -0.3350 |       -0.2528 |           -0.1741 |     0.0000 |       0.0247 |
-|     17 | EREGL.IS |  0.2662 | False         | EXCLUDE  |        0.0302 |       -0.1898 |       -0.2702 |           -0.0500 |     0.0000 |       0.0271 |
+|      1 | GARAN.IS |  0.7838 | True          | BUY      |        0.0203 |        0.0840 |        0.0248 |           -0.0874 |     1.0000 |       0.0199 |
+|      2 | BIMAS.IS |  0.7632 | True          | BUY      |        0.1043 |       -0.0647 |        0.0773 |            0.0328 |     1.0000 |       0.0206 |
+|      3 | THYAO.IS |  0.6750 | True          | SELL     |        0.0923 |        0.1702 |        0.0342 |           -0.1377 |     1.0000 |       0.0237 |
+|      4 | KCHOL.IS |  0.6294 | True          | BUY      |       -0.0099 |       -0.1649 |       -0.0761 |           -0.1475 |     0.0000 |       0.0187 |
+|      5 | SAHOL.IS |  0.6206 | True          | SELL     |        0.0094 |       -0.1524 |       -0.2328 |            0.0173 |     0.0000 |       0.0191 |
+|      6 | TUPRS.IS |  0.5956 | False         | SELL     |        0.0951 |       -0.1269 |        0.6165 |           -0.0083 |     1.0000 |       0.0249 |
+|      7 | PGSUS.IS |  0.5897 | False         | EXCLUDE  |        0.0940 |        0.1261 |       -0.0672 |            0.1096 |     1.0000 |       0.0251 |
+|      8 | YKBNK.IS |  0.5647 | False         | EXCLUDE  |       -0.0347 |       -0.0816 |       -0.1801 |            0.0564 |     0.0000 |       0.0205 |
+|      9 | TCELL.IS |  0.5588 | False         | SELL     |       -0.0155 |       -0.1436 |       -0.2190 |           -0.0339 |     0.0000 |       0.0201 |
+|     10 | TOASO.IS |  0.5191 | False         | EXCLUDE  |        0.2489 |        0.0026 |       -0.0726 |            0.0916 |     1.0000 |       0.0316 |
+|     11 | ASELS.IS |  0.4779 | False         | EXCLUDE  |        0.1641 |       -0.0175 |        0.0230 |           -0.1365 |     0.5000 |       0.0303 |
+|     12 | ARCLK.IS |  0.4235 | False         | EXCLUDE  |       -0.0767 |       -0.3543 |       -0.4547 |           -0.2839 |     0.0000 |       0.0193 |
+|     13 | AKBNK.IS |  0.4059 | False         | EXCLUDE  |       -0.0289 |       -0.1693 |       -0.2370 |           -0.0291 |     0.0000 |       0.0207 |
+|     14 | SISE.IS  |  0.3853 | False         | EXCLUDE  |        0.0225 |       -0.2125 |       -0.3124 |           -0.0435 |     0.0000 |       0.0222 |
+|     15 | EREGL.IS |  0.3809 | False         | SELL     |        0.1025 |       -0.1622 |       -0.2325 |           -0.0600 |     0.5000 |       0.0274 |
+|     16 | FROTO.IS |  0.3147 | False         | EXCLUDE  |       -0.0443 |       -0.1675 |       -0.2518 |           -0.0492 |     0.0000 |       0.0238 |
+|     17 | PETKM.IS |  0.3118 | False         | SELL     |       -0.0007 |       -0.2991 |       -0.2313 |           -0.1680 |     0.0000 |       0.0243 |
 
 ## Factor Contribution Breakdown
 
 |   rank | symbol   |   score |   momentum_1m_relative_contribution |   momentum_3m_relative_contribution |   momentum_6m_relative_contribution |   volume_increase_relative_contribution |   above_ma_relative_contribution |   volatility_penalty_relative_contribution |
 |-------:|:---------|--------:|------------------------------------:|------------------------------------:|------------------------------------:|----------------------------------------:|---------------------------------:|-------------------------------------------:|
-|      1 | GARAN.IS |  0.7721 |                              0.0533 |                              0.1714 |                              0.1600 |                                  0.0229 |                           0.1657 |                                     0.4267 |
-|      2 | BIMAS.IS |  0.7485 |                              0.1022 |                              0.1415 |                              0.1886 |                                  0.0511 |                           0.1709 |                                     0.3458 |
-|      3 | THYAO.IS |  0.6574 |                              0.1074 |                              0.2282 |                              0.2013 |                                  0.0179 |                           0.1946 |                                     0.2506 |
-|      4 | KCHOL.IS |  0.6515 |                              0.0542 |                              0.0948 |                              0.1490 |                                  0.0135 |                           0.0745 |                                     0.6140 |
-|      5 | SAHOL.IS |  0.6456 |                              0.0729 |                              0.1093 |                              0.0957 |                                  0.0638 |                           0.0752 |                                     0.5831 |
+|      1 | GARAN.IS |  0.7838 |                              0.0675 |                              0.1689 |                              0.1576 |                                  0.0225 |                           0.1632 |                                     0.4203 |
+|      2 | BIMAS.IS |  0.7632 |                              0.1156 |                              0.1387 |                              0.1850 |                                  0.0539 |                           0.1676 |                                     0.3391 |
+|      3 | THYAO.IS |  0.6750 |                              0.0959 |                              0.2222 |                              0.1961 |                                  0.0174 |                           0.1895 |                                     0.2789 |
+|      4 | KCHOL.IS |  0.6294 |                              0.0561 |                              0.0841 |                              0.1402 |                                  0.0140 |                           0.0701 |                                     0.6355 |
+|      5 | SAHOL.IS |  0.6206 |                              0.0758 |                              0.1137 |                              0.0711 |                                  0.0616 |                           0.0711 |                                     0.6066 |
 
 ## Buy List
 
-BIMAS.IS, THYAO.IS, SAHOL.IS
+GARAN.IS, BIMAS.IS, KCHOL.IS
 
 ## Hold List
 
-GARAN.IS, KCHOL.IS
+No holds from the previous rebalance.
 
 ## Sell List
 
-TUPRS.IS, YKBNK.IS, PETKM.IS
+THYAO.IS, SAHOL.IS, TUPRS.IS, TCELL.IS, EREGL.IS, PETKM.IS
 
 ## Why These Stocks Were Selected
 
@@ -78,16 +78,16 @@ Excluded top-20 names did not rank inside the active portfolio size. They may st
 
 |   rank | symbol   |   score | action   |
 |-------:|:---------|--------:|:---------|
-|      6 | TUPRS.IS |  0.6074 | SELL     |
-|      7 | PGSUS.IS |  0.5985 | EXCLUDE  |
-|      8 | YKBNK.IS |  0.5809 | SELL     |
-|      9 | TCELL.IS |  0.5397 | EXCLUDE  |
-|     10 | TOASO.IS |  0.5132 | EXCLUDE  |
-|     11 | ASELS.IS |  0.4824 | EXCLUDE  |
-|     12 | ARCLK.IS |  0.4338 | EXCLUDE  |
-|     13 | AKBNK.IS |  0.4309 | EXCLUDE  |
-|     14 | SISE.IS  |  0.3897 | EXCLUDE  |
-|     15 | FROTO.IS |  0.3721 | EXCLUDE  |
+|      6 | TUPRS.IS |  0.5956 | SELL     |
+|      7 | PGSUS.IS |  0.5897 | EXCLUDE  |
+|      8 | YKBNK.IS |  0.5647 | EXCLUDE  |
+|      9 | TCELL.IS |  0.5588 | SELL     |
+|     10 | TOASO.IS |  0.5191 | EXCLUDE  |
+|     11 | ASELS.IS |  0.4779 | EXCLUDE  |
+|     12 | ARCLK.IS |  0.4235 | EXCLUDE  |
+|     13 | AKBNK.IS |  0.4059 | EXCLUDE  |
+|     14 | SISE.IS  |  0.3853 | EXCLUDE  |
+|     15 | EREGL.IS |  0.3809 | SELL     |
 
 ## Main Risks This Month
 
