@@ -1,15 +1,15 @@
-# BIST RankingBot Aylık Yatırımcı Raporu - 2026-12-24
+# BIST RankingBot Aylık Yatırımcı Raporu - 2026-12-28
 
-- Rapor Tarihi: 2026-12-24
-- Son Güncelleme: 2026-12-28 08:56
+- Rapor Tarihi: 2026-12-28
+- Son Güncelleme: 2026-12-29 08:55
 
 ## Yönetici Özeti
 
 ## BU AY YAPILACAKLAR
 
-- AL: GARAN.IS, BIMAS.IS, KCHOL.IS
+- AL: GARAN.IS, BIMAS.IS, PGSUS.IS
 - AZALT: -
-- ÇIK: THYAO.IS, SAHOL.IS, TUPRS.IS, TCELL.IS, EREGL.IS, PETKM.IS
+- ÇIK: THYAO.IS, TUPRS.IS, YKBNK.IS, ARCLK.IS, PETKM.IS
 - NAKIT: %40
 
 Neden Nakit Tutuluyor?
@@ -22,56 +22,55 @@ Cash allocation %: %40
 
 |   Rank | Stock    | Action   |   Weight % |   Allocation TL |   Expected Return % |   Expected Return TL |   Target Price |   Stop Price |   Risk/Reward | Conviction   |
 |-------:|:---------|:---------|-----------:|----------------:|--------------------:|---------------------:|---------------:|-------------:|--------------:|:-------------|
-|      1 | GARAN.IS | AL       |     0.2167 |      21672.6880 |              0.0144 |             311.8390 |       142.7245 |     133.6650 |        0.2878 | MEDIUM       |
-|      2 | BIMAS.IS | AL       |     0.2142 |      21424.6982 |              0.0190 |             407.6878 |       402.2616 |     375.0125 |        0.3806 | MEDIUM       |
-|      3 | KCHOL.IS | AL       |     0.1690 |      16902.6138 |              0.0055 |              92.3632 |       181.7880 |     171.7600 |        0.1093 | LOW          |
+|      1 | GARAN.IS | AL       |     0.2246 |      22458.1098 |              0.0595 |            1335.5026 |       146.5242 |     131.3850 |        1.1893 | HIGH         |
+|      2 | BIMAS.IS | AL       |     0.1929 |      19293.7576 |              0.0125 |             242.1120 |       393.8815 |     369.5500 |        0.2510 | MEDIUM       |
+|      3 | PGSUS.IS | AL       |     0.1825 |      18248.1326 |              0.0528 |             963.3858 |       171.0790 |     154.3750 |        1.0559 | MEDIUM       |
 |      4 | CASH     | CASH     |     0.4000 |      40000.0000 |              0.0000 |               0.0000 |                |              |               | CASH         |
 
 ## Portföy Önerisi
 
-|   Sıra | Hisse    | Aksiyon   |   Giriş Fiyatı |   Hedef Alt % |   Hedef Orta % |   Hedef Üst % |   Hedef Alt Fiyat |   Hedef Orta Fiyat |   Hedef Üst Fiyat |   Stop / Risk Fiyatı | Öneri Kalitesi   |   Güven Puanı | Ana Sebep                                                       | Risk Notu                                                                  |
-|-------:|:---------|:----------|---------------:|--------------:|---------------:|--------------:|------------------:|-------------------:|------------------:|---------------------:|:-----------------|--------------:|:----------------------------------------------------------------|:---------------------------------------------------------------------------|
-|      1 | GARAN.IS | AL        |       140.7000 |       -0.0469 |         0.0144 |        0.0926 |          134.1030 |           142.7245 |          153.7278 |             133.6650 | MEDIUM           |       81.6600 | 6A momentum pozitif; 3A momentum destekli; trend desteği var    | Risk sinyali sınırlı                                                       |
-|      2 | BIMAS.IS | AL        |       394.7500 |       -0.0206 |         0.0190 |        0.0715 |          386.6347 |           402.2616 |          422.9756 |             375.0125 | MEDIUM           |       81.6600 | 6A momentum pozitif; trend desteği var; hacim artışı var        | Risk sinyali sınırlı                                                       |
-|      3 | THYAO.IS | SAT       |       340.2500 |       -0.0479 |        -0.0140 |        0.1281 |          323.9628 |           335.4745 |          383.8408 |             323.2375 | LOW              |       81.6600 | 6A momentum pozitif; 3A momentum destekli; trend desteği var    | Risk sinyali sınırlı                                                       |
-|      4 | KCHOL.IS | AL        |       180.8000 |       -0.0186 |         0.0055 |        0.0730 |          177.4284 |           181.7880 |          193.9941 |             171.7600 | LOW              |       81.6600 | volatilite görece düşük                                         | kisa vadeli momentum negatif; trend desteği zayıf                          |
-|      5 | SAHOL.IS | SAT       |        74.8000 |       -0.0773 |        -0.0017 |        0.0843 |           69.0179 |            74.6749 |           81.1050 |              69.0179 | LOW              |       81.6600 | hacim artışı var; volatilite görece düşük                       | trend desteği zayıf; alt bant riski belirgin                               |
-|      6 | TUPRS.IS | SAT       |       348.2500 |       -0.0856 |        -0.0049 |        0.1094 |          318.4549 |           346.5320 |          386.3491 |             318.4549 | LOW              |       81.6600 | 6A momentum pozitif; trend desteği var; volatilite görece düşük | alt bant riski belirgin                                                    |
-|      9 | TCELL.IS | SAT       |        81.4000 |       -0.0399 |        -0.0056 |        0.0269 |           78.1498 |            80.9404 |           83.5856 |              77.3300 | LOW              |       81.6600 | volatilite görece düşük                                         | kisa vadeli momentum negatif; trend desteği zayıf                          |
-|     15 | EREGL.IS | SAT       |        31.6200 |       -0.0407 |        -0.0095 |        0.0613 |           30.3327 |            31.3185 |           33.5580 |              29.8879 | LOW              |       81.6600 | trend desteği var                                               | Risk sinyali sınırlı                                                       |
-|     17 | PETKM.IS | SAT       |        14.7600 |       -0.1303 |        -0.0311 |        0.0339 |           12.8371 |            14.3015 |           15.2605 |              12.8371 | LOW              |       81.6600 | volatilite görece düşük                                         | kisa vadeli momentum negatif; trend desteği zayıf; alt bant riski belirgin |
+|   Sıra | Hisse    | Aksiyon   |   Giriş Fiyatı |   Hedef Alt % |   Hedef Orta % |   Hedef Üst % |   Hedef Alt Fiyat |   Hedef Orta Fiyat |   Hedef Üst Fiyat |   Stop / Risk Fiyatı | Öneri Kalitesi   |   Güven Puanı | Ana Sebep                                                        | Risk Notu                                                                  |
+|-------:|:---------|:----------|---------------:|--------------:|---------------:|--------------:|------------------:|-------------------:|------------------:|---------------------:|:-----------------|--------------:|:-----------------------------------------------------------------|:---------------------------------------------------------------------------|
+|      1 | GARAN.IS | AL        |       138.3000 |       -0.0096 |         0.0595 |        0.1353 |          136.9717 |           146.5242 |          157.0151 |             131.3850 | HIGH             |       80.3600 | 3A momentum destekli; trend desteği var; volatilite görece düşük | Risk sinyali sınırlı                                                       |
+|      2 | BIMAS.IS | AL        |       389.0000 |       -0.0206 |         0.0125 |        0.0684 |          381.0030 |           393.8815 |          415.6256 |             369.5500 | MEDIUM           |       80.3600 | 6A momentum pozitif; trend desteği var; volatilite görece düşük  | Risk sinyali sınırlı                                                       |
+|      3 | THYAO.IS | SAT       |       333.5000 |       -0.0621 |        -0.0140 |        0.0949 |          312.7815 |           328.8193 |          365.1419 |             312.7815 | LOW              |       80.3600 | 6A momentum pozitif; 3A momentum destekli; trend desteği var     | alt bant riski belirgin                                                    |
+|      4 | TUPRS.IS | SAT       |       351.0000 |       -0.0864 |        -0.0049 |        0.1268 |          320.6728 |           349.2685 |          395.5221 |             320.6728 | LOW              |       80.3600 | 6A momentum pozitif; trend desteği var; volatilite görece düşük  | alt bant riski belirgin                                                    |
+|      5 | PGSUS.IS | AL        |       162.5000 |       -0.0181 |         0.0528 |        0.2033 |          159.5541 |           171.0790 |          195.5393 |             154.3750 | MEDIUM           |       80.3600 | 3A momentum destekli; trend desteği var; hacim artışı var        | Risk sinyali sınırlı                                                       |
+|      7 | YKBNK.IS | SAT       |        33.2200 |       -0.0534 |        -0.0090 |        0.0771 |           31.4465 |            32.9219 |           35.7808 |              31.4465 | LOW              |       80.3600 | volatilite görece düşük                                          | trend desteği zayıf; alt bant riski belirgin                               |
+|     12 | ARCLK.IS | SAT       |        55.4000 |       -0.0853 |        -0.0003 |        0.1162 |           50.6767 |            55.3852 |           61.8389 |              50.6767 | LOW              |       80.3600 | volatilite görece düşük                                          | kisa vadeli momentum negatif; trend desteği zayıf; alt bant riski belirgin |
+|     15 | PETKM.IS | SAT       |        14.7200 |       -0.1226 |        -0.0135 |        0.0481 |           12.9150 |            14.5212 |           15.4287 |              12.9150 | LOW              |       80.3600 | volatilite görece düşük                                          | kisa vadeli momentum negatif; trend desteği zayıf; alt bant riski belirgin |
 
 ## İlk 20 Sıralama
 
 |   Sıra | Hisse    | Öneri Kalitesi   | Aksiyon      |   1A Momentum |   3A Momentum |   6A Momentum |   Hacim Değişimi | Trend Durumu      |   Volatilite |   Beklenen Getiri Orta % |
 |-------:|:---------|:-----------------|:-------------|--------------:|--------------:|--------------:|-----------------:|:------------------|-------------:|-------------------------:|
-|      1 | GARAN.IS | MEDIUM           | AL           |        0.0203 |        0.0840 |        0.0248 |          -0.0874 | Güçlü trend       |       0.0199 |                   0.0144 |
-|      2 | BIMAS.IS | MEDIUM           | AL           |        0.1043 |       -0.0647 |        0.0773 |           0.0328 | Güçlü trend       |       0.0206 |                   0.0190 |
-|      3 | THYAO.IS | LOW              | SAT          |        0.0923 |        0.1702 |        0.0342 |          -0.1377 | Güçlü trend       |       0.0237 |                  -0.0140 |
-|      4 | KCHOL.IS | LOW              | AL           |       -0.0099 |       -0.1649 |       -0.0761 |          -0.1475 | Trend altı        |       0.0187 |                   0.0055 |
-|      5 | SAHOL.IS | LOW              | SAT          |        0.0094 |       -0.1524 |       -0.2328 |           0.0173 | Trend altı        |       0.0191 |                  -0.0017 |
-|      6 | TUPRS.IS | LOW              | SAT          |        0.0951 |       -0.1269 |        0.6165 |          -0.0083 | Güçlü trend       |       0.0249 |                  -0.0049 |
-|      7 | PGSUS.IS | LOW              | PORTFOY_DISI |        0.0940 |        0.1261 |       -0.0672 |           0.1096 | Güçlü trend       |       0.0251 |                   0.0425 |
-|      8 | YKBNK.IS | LOW              | PORTFOY_DISI |       -0.0347 |       -0.0816 |       -0.1801 |           0.0564 | Trend altı        |       0.0205 |                   0.0000 |
-|      9 | TCELL.IS | LOW              | SAT          |       -0.0155 |       -0.1436 |       -0.2190 |          -0.0339 | Trend altı        |       0.0201 |                  -0.0056 |
-|     10 | TOASO.IS | LOW              | PORTFOY_DISI |        0.2489 |        0.0026 |       -0.0726 |           0.0916 | Güçlü trend       |       0.0316 |                   0.0355 |
-|     11 | ASELS.IS | LOW              | PORTFOY_DISI |        0.1641 |       -0.0175 |        0.0230 |          -0.1365 | Kısmen trend üstü |       0.0303 |                   0.0415 |
-|     12 | ARCLK.IS | LOW              | PORTFOY_DISI |       -0.0767 |       -0.3543 |       -0.4547 |          -0.2839 | Trend altı        |       0.0193 |                   0.0571 |
-|     13 | AKBNK.IS | LOW              | PORTFOY_DISI |       -0.0289 |       -0.1693 |       -0.2370 |          -0.0291 | Trend altı        |       0.0207 |                   0.0516 |
-|     14 | SISE.IS  | LOW              | PORTFOY_DISI |        0.0225 |       -0.2125 |       -0.3124 |          -0.0435 | Trend altı        |       0.0222 |                   0.0680 |
-|     15 | EREGL.IS | LOW              | SAT          |        0.1025 |       -0.1622 |       -0.2325 |          -0.0600 | Kısmen trend üstü |       0.0274 |                  -0.0095 |
-|     16 | FROTO.IS | LOW              | PORTFOY_DISI |       -0.0443 |       -0.1675 |       -0.2518 |          -0.0492 | Trend altı        |       0.0238 |                   0.0350 |
-|     17 | PETKM.IS | LOW              | SAT          |       -0.0007 |       -0.2991 |       -0.2313 |          -0.1680 | Trend altı        |       0.0243 |                  -0.0311 |
+|      1 | GARAN.IS | MEDIUM           | AL           |        0.0014 |        0.0713 |       -0.0014 |          -0.1624 | Kısmen trend üstü |       0.0200 |                   0.0595 |
+|      2 | BIMAS.IS | LOW              | AL           |        0.0559 |       -0.0718 |        0.0805 |          -0.0070 | Güçlü trend       |       0.0206 |                   0.0125 |
+|      3 | THYAO.IS | LOW              | SAT          |        0.0621 |        0.1441 |        0.0152 |          -0.1719 | Güçlü trend       |       0.0237 |                  -0.0140 |
+|      4 | TUPRS.IS | LOW              | SAT          |        0.0636 |       -0.0677 |        0.5120 |          -0.0304 | Güçlü trend       |       0.0245 |                  -0.0049 |
+|      5 | PGSUS.IS | LOW              | AL           |        0.0649 |        0.1412 |       -0.0798 |           0.0948 | Güçlü trend       |       0.0250 |                   0.0528 |
+|      6 | KCHOL.IS | LOW              | PORTFOY_DISI |       -0.0628 |       -0.1709 |       -0.0897 |          -0.1952 | Trend altı        |       0.0187 |                   0.0055 |
+|      7 | YKBNK.IS | LOW              | SAT          |        0.0091 |       -0.0772 |       -0.1818 |          -0.0337 | Trend altı        |       0.0205 |                  -0.0090 |
+|      8 | SAHOL.IS | LOW              | PORTFOY_DISI |       -0.0390 |       -0.1630 |       -0.2594 |          -0.0190 | Trend altı        |       0.0192 |                   0.0589 |
+|      9 | TCELL.IS | LOW              | PORTFOY_DISI |       -0.0490 |       -0.1347 |       -0.2178 |          -0.0839 | Trend altı        |       0.0201 |                   0.0125 |
+|     10 | TOASO.IS | LOW              | PORTFOY_DISI |        0.1244 |        0.0361 |       -0.0590 |           0.0129 | Güçlü trend       |       0.0313 |                   0.0522 |
+|     11 | ASELS.IS | LOW              | PORTFOY_DISI |        0.0994 |        0.0797 |       -0.0155 |          -0.1797 | Kısmen trend üstü |       0.0285 |                   0.0485 |
+|     12 | ARCLK.IS | LOW              | SAT          |       -0.1303 |       -0.3413 |       -0.4449 |          -0.3033 | Trend altı        |       0.0189 |                  -0.0003 |
+|     13 | AKBNK.IS | LOW              | PORTFOY_DISI |       -0.0325 |       -0.1702 |       -0.2550 |          -0.0893 | Trend altı        |       0.0208 |                   0.0505 |
+|     14 | SISE.IS  | LOW              | PORTFOY_DISI |       -0.0345 |       -0.1941 |       -0.3134 |          -0.0512 | Trend altı        |       0.0223 |                   0.0680 |
+|     15 | PETKM.IS | LOW              | SAT          |       -0.0509 |       -0.2428 |       -0.2253 |          -0.1128 | Trend altı        |       0.0236 |                  -0.0135 |
+|     16 | FROTO.IS | LOW              | PORTFOY_DISI |       -0.1245 |       -0.1583 |       -0.2650 |          -0.0808 | Trend altı        |       0.0236 |                   0.0218 |
+|     17 | EREGL.IS | LOW              | PORTFOY_DISI |        0.0098 |       -0.1594 |       -0.2359 |          -0.0785 | Trend altı        |       0.0273 |                   0.0350 |
 
 ## Al/Sat Özet
 
 | Kategori                | Hisseler                                                                                       |
 |:------------------------|:-----------------------------------------------------------------------------------------------|
-| Alınacaklar             | GARAN.IS, BIMAS.IS, KCHOL.IS                                                                   |
+| Alınacaklar             | GARAN.IS, BIMAS.IS, PGSUS.IS                                                                   |
 | Tutulacaklar            | -                                                                                              |
-| Satılacaklar            | THYAO.IS, SAHOL.IS, TUPRS.IS, TCELL.IS, EREGL.IS, PETKM.IS                                     |
-| Portföy dışı kalanlar   | PGSUS.IS, YKBNK.IS, TOASO.IS, ASELS.IS, ARCLK.IS, AKBNK.IS, SISE.IS, FROTO.IS                  |
-| Nakit kuralı            | Beklenen getiri etkin %0.55 eşiğinin altında ise AL önerisi verilmez; kalan sermaye CASH olur. |
+| Satılacaklar            | THYAO.IS, TUPRS.IS, YKBNK.IS, ARCLK.IS, PETKM.IS                                               |
+| Portföy dışı kalanlar   | KCHOL.IS, SAHOL.IS, TCELL.IS, TOASO.IS, ASELS.IS, AKBNK.IS, SISE.IS, FROTO.IS, EREGL.IS        |
+| Nakit kuralı            | Beklenen getiri etkin %1.25 eşiğinin altında ise AL önerisi verilmez; kalan sermaye CASH olur. |
 | Nitelikli fırsat sayısı | 3                                                                                              |
 
 ## PORTFOY_DEGISIMI
@@ -85,9 +84,9 @@ Cash allocation %: %40
 | EREGL.IS | UNCHANGED |
 | FROTO.IS | UNCHANGED |
 | GARAN.IS | UNCHANGED |
-| KCHOL.IS | INCREASED |
+| KCHOL.IS | UNCHANGED |
 | PETKM.IS | UNCHANGED |
-| PGSUS.IS | UNCHANGED |
+| PGSUS.IS | INCREASED |
 | SAHOL.IS | UNCHANGED |
 | SISE.IS  | UNCHANGED |
 | TCELL.IS | UNCHANGED |
@@ -100,18 +99,18 @@ Cash allocation %: %40
 
 | Gösterge               | Değer                                                        |
 |:-----------------------|:-------------------------------------------------------------|
-| BIST100 Güncel Kapanış | 11073.5                                                      |
-| BIST100 MA200          | 13136.46201171875                                            |
+| BIST100 Güncel Kapanış | 11043.2998046875                                             |
+| BIST100 MA200          | 13125.800009765626                                           |
 | Risk ON / Risk OFF     | Risk OFF                                                     |
 | Aktif Model            | low_volatility                                               |
-| Güven Puanı            | 81.66                                                        |
+| Güven Puanı            | 80.36                                                        |
 | Açıklama               | BIST100 MA200 altında olduğu için savunmacı rejim izleniyor. |
 
 ## Paper Trade
 
 | Aktif Pozisyon   | Giriş Tarihi   |   Giriş Fiyatı |   Güncel Fiyat |   Getiri % |   Gerçekleşmemiş PnL |   Portföy Değeri |   Benchmark Getirisi |
 |:-----------------|:---------------|---------------:|---------------:|-----------:|---------------------:|-----------------:|---------------------:|
-| KCHOL.IS         | 2026-12-11     |       178.6000 |       180.8000 |     0.0123 |          483481.6805 |   647111745.0241 |              -0.1904 |
-| PGSUS.IS         | 2026-12-14     |       159.2000 |       165.2000 |     0.0377 |         3711571.3282 |   647111745.0241 |              -0.1904 |
-| BIMAS.IS         | 2026-12-21     |       397.7500 |       394.7500 |    -0.0075 |         -543945.2946 |   647111745.0241 |              -0.1904 |
-| GARAN.IS         | 2026-12-22     |       140.0000 |       140.7000 |     0.0050 |          177108.0628 |   647111745.0241 |              -0.1904 |
+| KCHOL.IS         | 2026-12-11     |       178.6000 |       177.5000 |    -0.0062 |         -241742.5169 |   643066525.0552 |              -0.1942 |
+| PGSUS.IS         | 2026-12-14     |       159.2000 |       162.5000 |     0.0207 |         2041366.1183 |   643066525.0552 |              -0.1942 |
+| BIMAS.IS         | 2026-12-21     |       397.7500 |       389.0000 |    -0.0220 |        -1586507.1093 |   643066525.0552 |              -0.1942 |
+| GARAN.IS         | 2026-12-22     |       140.0000 |       138.3000 |    -0.0121 |         -430120.6841 |   643066525.0552 |              -0.1942 |

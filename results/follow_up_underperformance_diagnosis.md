@@ -2,48 +2,48 @@
 
 - Start date: 2026-06-01
 - Starting portfolio: EREGL.IS, SISE.IS, BIMAS.IS
-- Current portfolio return: -15.57%
-- BIST100 return: -19.20%
-- Excess return: 3.63%
+- Current portfolio return: -16.76%
+- BIST100 return: -19.42%
+- Excess return: 2.66%
 
 ## Per-Stock Contribution
 
 | symbol   | sector           |   weight |   start_price |   current_price |   return |   portfolio_contribution |
 |:---------|:-----------------|---------:|--------------:|----------------:|---------:|-------------------------:|
-| EREGL.IS | Steel            |   0.3333 |       40.0000 |         31.6200 |  -0.2095 |                  -0.0698 |
-| SISE.IS  | Glass/Industrial |   0.3333 |       45.5000 |         30.9000 |  -0.3209 |                  -0.1070 |
-| BIMAS.IS | Retail           |   0.3333 |      371.2500 |        394.7500 |   0.0633 |                   0.0211 |
+| EREGL.IS | Steel            |   0.3333 |       40.0000 |         30.9000 |  -0.2275 |                  -0.0758 |
+| SISE.IS  | Glass/Industrial |   0.3333 |       45.5000 |         30.8000 |  -0.3231 |                  -0.1077 |
+| BIMAS.IS | Retail           |   0.3333 |      371.2500 |        389.0000 |   0.0478 |                   0.0159 |
 
 ## Universe Leaders During Follow-Up
 
 | symbol   | sector             |   period_return |
 |:---------|:-------------------|----------------:|
-| TUPRS.IS | Energy/Refinery    |          0.4475 |
-| THYAO.IS | Airlines           |          0.1672 |
-| GARAN.IS | Banks              |          0.1430 |
-| BIMAS.IS | Retail             |          0.0821 |
-| YKBNK.IS | Banks              |         -0.0168 |
-| TOASO.IS | Autos              |         -0.0177 |
-| PGSUS.IS | Airlines           |         -0.0190 |
-| KCHOL.IS | Holdings           |         -0.0280 |
-| ASELS.IS | Defense/Technology |         -0.0476 |
-| AKBNK.IS | Banks              |         -0.0754 |
+| TUPRS.IS | Energy/Refinery    |          0.4589 |
+| THYAO.IS | Airlines           |          0.1441 |
+| GARAN.IS | Banks              |          0.1235 |
+| BIMAS.IS | Retail             |          0.0664 |
+| YKBNK.IS | Banks              |         -0.0060 |
+| TOASO.IS | Autos              |         -0.0304 |
+| PGSUS.IS | Airlines           |         -0.0350 |
+| KCHOL.IS | Holdings           |         -0.0457 |
+| ASELS.IS | Defense/Technology |         -0.0482 |
+| AKBNK.IS | Banks              |         -0.0895 |
 
 ## Sector/Proxy Group Leaders
 
 | sector             |   period_return |
 |:-------------------|----------------:|
-| Energy/Refinery    |          0.4475 |
-| Retail             |          0.0821 |
-| Airlines           |          0.0741 |
-| Banks              |          0.0170 |
-| Defense/Technology |         -0.0476 |
-| Holdings           |         -0.0938 |
-| Autos              |         -0.1337 |
-| Telecom            |         -0.1657 |
-| Steel              |         -0.1988 |
-| Glass/Industrial   |         -0.3209 |
-| Petrochemicals     |         -0.3599 |
+| Energy/Refinery    |          0.4589 |
+| Retail             |          0.0664 |
+| Airlines           |          0.0545 |
+| Banks              |          0.0093 |
+| Defense/Technology |         -0.0482 |
+| Holdings           |         -0.1147 |
+| Autos              |         -0.1477 |
+| Telecom            |         -0.1713 |
+| Steel              |         -0.2170 |
+| Glass/Industrial   |         -0.3231 |
+| Petrochemicals     |         -0.3617 |
 | Durables           |         -0.4673 |
 
 ## Leadership Rotation Finding
@@ -54,12 +54,12 @@ The fixed Top3 basket made money, but the strongest benchmark-relative move came
 
 | symbol   | sector             |   period_return |
 |:---------|:-------------------|----------------:|
-| TUPRS.IS | Energy/Refinery    |          0.4475 |
-| THYAO.IS | Airlines           |          0.1672 |
-| GARAN.IS | Banks              |          0.1430 |
-| YKBNK.IS | Banks              |         -0.0168 |
-| TOASO.IS | Autos              |         -0.0177 |
-| PGSUS.IS | Airlines           |         -0.0190 |
-| KCHOL.IS | Holdings           |         -0.0280 |
-| ASELS.IS | Defense/Technology |         -0.0476 |
-| AKBNK.IS | Banks              |         -0.0754 |
+| TUPRS.IS | Energy/Refinery    |          0.4589 |
+| THYAO.IS | Airlines           |          0.1441 |
+| GARAN.IS | Banks              |          0.1235 |
+| YKBNK.IS | Banks              |         -0.0060 |
+| TOASO.IS | Autos              |         -0.0304 |
+| PGSUS.IS | Airlines           |         -0.0350 |
+| KCHOL.IS | Holdings           |         -0.0457 |
+| ASELS.IS | Defense/Technology |         -0.0482 |
+| AKBNK.IS | Banks              |         -0.0895 |
