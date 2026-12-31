@@ -11,11 +11,11 @@ This report evaluates performance in both TL and USD terms. USD performance is e
 
 ## Paper Portfolio TL / USD
 
-- Latest portfolio value TL: 653,037,562.27
-- Portfolio TL return: 28668.17%
-- USDTRY return over paper period: 12.54%
-- Portfolio USD return: 25462.45%
-- Benchmark TL return: -16.26%
+- Latest portfolio value TL: 655,415,989.26
+- Portfolio TL return: 28772.95%
+- USDTRY return over paper period: 12.63%
+- Portfolio USD return: 25535.96%
+- Benchmark TL return: -15.96%
 
 ## Best Model TL / USD
 
@@ -25,8 +25,8 @@ This report evaluates performance in both TL and USD terms. USD performance is e
 
 | metric             |      TL |     USD |   USDTRY |
 |:-------------------|--------:|--------:|---------:|
-| total_return       | 19.6478 |  0.8165 |  10.3667 |
-| avg_monthly_return |  0.0348 |  0.0111 |   0.0258 |
+| total_return       | 19.7498 |  0.8255 |  10.3667 |
+| avg_monthly_return |  0.0349 |  0.0111 |   0.0258 |
 | max_drawdown       | -0.3455 | -0.4140 |  -0.2322 |
 | win_rate           |  0.6176 |  0.5000 |          |
 
@@ -34,4 +34,4 @@ Interpretation: USD return converts TL strategy returns by the monthly USDTRY ch
 
 ## Market Reference
 
-- Latest BIST100 close: 11,475.90
+- Latest BIST100 close: 11,516.90
