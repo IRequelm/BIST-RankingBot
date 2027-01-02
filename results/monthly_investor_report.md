@@ -1,7 +1,7 @@
 # BIST RankingBot Aylık Yatırımcı Raporu - 2026-12-31
 
 - Rapor Tarihi: 2026-12-31
-- Son Güncelleme: 2027-01-01 08:58
+- Son Güncelleme: 2027-01-02 08:38
 
 ## Yönetici Özeti
 
